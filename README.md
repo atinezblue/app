@@ -30,3 +30,12 @@ Google Play: [com.cleanlauncher](https://play.google.com/store/apps/details?id=c
 |---|---|
 | Privacy Policy | [https://atinezblue.github.io/app/cleanlauncher/privacy.html](https://atinezblue.github.io/app/cleanlauncher/privacy.html) |
 | Support | [https://atinezblue.github.io/app/cleanlauncher/support.html](https://atinezblue.github.io/app/cleanlauncher/support.html) |
+
+## Habisabi: Habit Tracker
+
+Not in the stores yet (December 2026). The app opens both pages from its settings, and App Store Connect and Play Console need these addresses.
+
+| Page | URL |
+|---|---|
+| Privacy Policy | [https://atinezblue.github.io/app/habisabi/privacy.html](https://atinezblue.github.io/app/habisabi/privacy.html) |
+| Support | [https://atinezblue.github.io/app/habisabi/support.html](https://atinezblue.github.io/app/habisabi/support.html) |
